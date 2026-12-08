@@ -4,14 +4,14 @@ import { fileURLToPath } from 'node:url';
 import chalk from 'chalk';
 
 const ownerNumbers = new Set([
-    '5214436165999',
+    '51907071260',
     '905364919591'
 ]);
 
 export const config = {
     botName: 'Raiden-WaBot',
     devName: 'Ryuzei-Ts',
-    prefix: '.',
+    prefix: '/',
     owner: ownerNumbers,
     banner: 'https://cdn.ryuzei.xyz/files/mz6r0pg6.jpeg',
     icon: 'https://cdn.ryuzei.xyz/files/ddj5167z.jpeg',
